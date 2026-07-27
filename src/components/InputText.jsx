@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useDispatch } from "react-redux";
-import { setResults } from "../redux/feature/ListSlice";
+import { setResults } from "../redux/feature/listSlice";
 
 const InputText = () => {
 
