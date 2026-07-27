@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useDispatch } from "react-redux";
-import { removeTodoFromeList, updateResult } from "../redux/feature/ListSlice";
-import { addFavourite } from "../redux/feature/FavoriteSlice";
+import { removeTodoFromeList, updateResult } from "../redux/feature/listSlice";
+import { addFavourite } from "../redux/feature/favoriteSlice";
 
 const ListCard = ({ item, index }) => {
   const dispatch = useDispatch();

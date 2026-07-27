@@ -1,6 +1,6 @@
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { removeFavourite } from "../redux/feature/FavoriteSlice";
+import { removeFavourite } from "../redux/feature/favoriteSlice";
 
 const Favourite = () => {
   const dispatch = useDispatch();
